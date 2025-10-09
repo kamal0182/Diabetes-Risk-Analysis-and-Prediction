@@ -5,6 +5,6 @@ def Eda(data) -> pd.DataFrame :
     print(mv)
     print(data.dtypes)
     df_cleaned = data.drop_duplicates()
-    print("descriptive statistic of data  \n :" data.describe())
+    print("descriptive statistic of data  \n :" ,  data.describe())
     return df_cleaned 
  
